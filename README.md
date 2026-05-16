@@ -28,9 +28,6 @@ The dashboard helps analyze sales performance, outlet types, product categories,
 - Fruits, snacks, and household items performed strongly.
 - Supermarket Type1 had the highest outlet sales contribution.
 
-## Dashboard Preview
-(Add your dashboard screenshot here)
-
 ## 📂 Files Included
 - BlinkIT Grocery Dataset.xlsx
 - BlinkIT Grocery Data Excel Dashboard.xlsx
